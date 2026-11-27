@@ -15,6 +15,7 @@ import { TodolistComponent } from './shared/component/tododashboard/todolist/tod
 import { FormsModule } from '@angular/forms';
 import {MatDialogModule} from '@angular/material/dialog';
 import { GetConfirmComponent } from './shared/component/get-confirm/get-confirm.component';
+import { CommonModule } from '@angular/common';
 
 
 @NgModule({
@@ -35,7 +36,8 @@ import { GetConfirmComponent } from './shared/component/get-confirm/get-confirm.
     MatIconModule,
     MatSnackBarModule,
     FormsModule,
-    MatDialogModule
+    MatDialogModule,
+    CommonModule
 
   ],
   providers: [],
