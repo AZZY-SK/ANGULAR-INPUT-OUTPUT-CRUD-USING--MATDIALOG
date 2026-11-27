@@ -9,13 +9,23 @@ import { MatButtonModule } from '@angular/material/button';
 import {MatIconModule} from '@angular/material/icon';
 import {MatSnackBarModule} from '@angular/material/snack-bar';
 import { StudentComponent } from './shared/component/student tsk/student/student.component';
+import { TododashboardComponent } from './shared/component/tododashboard/tododashboard.component';
+import { TodoformComponent } from './shared/component/tododashboard/todoform/todoform.component';
+import { TodolistComponent } from './shared/component/tododashboard/todolist/todolist.component';
+import { FormsModule } from '@angular/forms';
+import {MatDialogModule} from '@angular/material/dialog';
+import { GetConfirmComponent } from './shared/component/get-confirm/get-confirm.component';
 
 
 @NgModule({
   declarations: [
     AppComponent,
     Todo1Component,
-    StudentComponent
+    StudentComponent,
+    TododashboardComponent,
+    TodoformComponent,
+    TodolistComponent,
+    GetConfirmComponent
   ],
   imports: [
     BrowserModule,
@@ -23,7 +33,9 @@ import { StudentComponent } from './shared/component/student tsk/student/student
     BrowserAnimationsModule,
     MatButtonModule,
     MatIconModule,
-    MatSnackBarModule
+    MatSnackBarModule,
+    FormsModule,
+    MatDialogModule
 
   ],
   providers: [],

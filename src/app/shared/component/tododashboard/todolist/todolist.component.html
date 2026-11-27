@@ -1,0 +1,22 @@
+  
+
+  <div class="card">
+    <div class="card-header bg-info">
+  <h3 class="text-center text-dark">TODO LIST</h3>
+
+    </div>
+    <div class="card-body">
+          <ul class="list-group" *ngFor="let todo of todoArr">
+             <li class="list-group-item d-flex justify-content-between align-items-center">
+                <div>
+                    <input  class="mr-2" type="checkbox" (change)="onclick(todo)" [checked]="todo.iscompleted">
+                    <strong>{{todo.todoitem}}</strong>
+                </div>
+                <div>
+                    <button mat-mini-fab class=" btn bg-transparent"><mat-icon class="text-success" (click)="onedit(todo)">edit</mat-icon></button>
+                    <button mat-mini-fab class=" btn bg-transparent ml-4" (click)="ondelete(todo.todoid)"><mat-icon class="text-danger">delete</mat-icon></button>
+                </div>
+             </li>
+          </ul>
+    </div>
+  </div>
